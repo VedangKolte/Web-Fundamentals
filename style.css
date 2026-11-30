@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7;
+}
+header {
+  background-color: #183b70;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.container {
+  width: 650px;
+  margin: 25px auto;
+}
+.balance-box, .card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+.balance-box {
+  text-align: center;
+  color: #183b70;
+}
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #2459a6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.row select {
+  width: 160px;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8f9fa;
+  padding: 10px;
+  margin-top: 8px;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+}
+.delete-btn {
+  width: auto;
+  margin-top: 0;
+  padding: 6px 12px;
+  background-color: #c0392b;
+}
